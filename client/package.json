@@ -82,8 +82,8 @@
     "gatsby-transformer-remark": "4.12.0",
     "i18next": "20.6.1",
     "jquery": "3.6.3",
-    "lodash": "4.17.21",
-    "lodash-es": "4.17.21",
+    "lodash": "4.18.1",
+    "lodash-es": "4.18.1",
     "monaco-editor": "0.28.1",
     "nanoid": "3.3.4",
     "normalize-url": "4.5.1",
@@ -129,7 +129,7 @@
     "typescript": "4.9.4",
     "util": "0.12.5",
     "uuid": "8.3.2",
-    "validator": "13.7.0"
+    "validator": "13.15.22"
   },
   "devDependencies": {
     "@babel/types": "7.20.7",
@@ -151,7 +151,7 @@
     "redux-saga-test-plan": "4.0.6",
     "serve": "13.0.4",
     "ts-node": "10.9.1",
-    "webpack": "5.75.0",
+    "webpack": "5.104.1",
     "webpack-cli": "4.10.0"
   }
 }
